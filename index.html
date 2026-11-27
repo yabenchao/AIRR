@@ -7,7 +7,6 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
     <!-- 新增：橫向導覽選單 -->
     <nav class="navbar">
         <a href="#nameSection">名字顯示</a>
@@ -18,7 +17,6 @@
 
     <!-- 為了避免內容被固定的選單遮住，加一個主內容容器 -->
     <main class="content-container">
-
         <!-- 功能一：輸入名字並顯示 -->
         <div id="nameSection" class="card">
             <h1>我的第一個網頁</h1>
@@ -66,9 +64,12 @@
             <input type="number" id="numB">
             <br>
             <button onclick="calculateMath()">計算結果</button>
+            <button onclick="clearMathHistory()" style="background-color: #dc3545; margin-left: 5px;">清除紀錄</button>
             <div id="mathResult"></div>
+            <hr style="margin: 15px 0; border: 0; border-top: 1px solid #eee;">
+            <h4>計算歷史紀錄 在這</h4>
+            <div id="mathHistory" style="font-size: 0.9em; color: #555;">尚無紀錄</div>
         </div>
-
     </main>
 
     <!-- 載入 JavaScript 檔案 -->
